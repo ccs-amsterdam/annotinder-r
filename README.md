@@ -1,5 +1,9 @@
 
-<!-- README.md is generated from README.Rmd. Please edit that file -->
+<!-- README.md is generated from README.Rmd. Please edit that file. -- Sorry, I just edited here! WvA-->
+
+**This is the R client for the old, deprecated version of annotinder. 
+For all new studies, please use the new [annotinder](https://github.com/ccs-amsterdam/annotinder)
+and the R client [annotinderr](https://github.com/ccs-amsterdam/annotinderr)!**
 
 Here’s a quick tutorial of current features.
 
